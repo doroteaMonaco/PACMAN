@@ -6,8 +6,8 @@
 
 # PACMAN
 
-<img width="1024" height="1024" alt="pacman" src="https://github.com/user-attachments/assets/fcfead05-8dce-4c8d-a759-907ad753b90e" />
 
+![alt text](pacman.png)
 
 <em>Empowering Seamless Control, Igniting Innovation Everywhere</em>
 
@@ -29,11 +29,6 @@
 ## 📄 Table of Contents
 
 - [Overview](#-overview)
-- [Getting Started](#-getting-started)
-    - [Prerequisites](#-prerequisites)
-    - [Installation](#-installation)
-    - [Usage](#-usage)
-    - [Testing](#-testing)
 
 ---
 
@@ -48,49 +43,7 @@ PACMAN is a powerful embedded development toolset tailored for microcontroller-b
 - 🔌 **External DLL Integration:** Enables modular extension and customization of core functionalities.
 - ⚙️ **System & Build Configuration:** Streamlines project setup, build processes, and hardware abstraction for scalable development.
 
----
-
-## 🚀 Getting Started
-
-### 📋 Prerequisites
-
-This project requires the following dependencies:
-
-- **Programming Language:** Header
-
-### ⚙️ Installation
-
-Build PACMAN from the source and install dependencies:
-
-1. **Clone the repository:**
-
-    ```sh
-    ❯ git clone https://github.com/doroteaMonaco/PACMAN
-    ```
-
-2. **Navigate to the project directory:**
-
-    ```sh
-    ❯ cd PACMAN
-    ```
-
-3. **Install the dependencies:**
-
-echo 'INSERT-INSTALL-COMMAND-HERE'
-
-### 💻 Usage
-
-Run the project with:
-
-echo 'INSERT-RUN-COMMAND-HERE'
-
-### 🧪 Testing
-
-Pacman uses the {__test_framework__} test framework. Run the test suite with:
-
-echo 'INSERT-TEST-COMMAND-HERE'
-
----
+---  
 
 <div align="left"><a href="#top">⬆ Return</a></div>
 
